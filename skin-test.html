@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Skin Test | GlowCare</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">GLOWCARE</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="skin-test.html">Skin Test</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="cart.html" class="cart-btn">Cart</a>
+    </header>
+
+    <section class="test-hero">
+        <p class="subtitle">KNOW YOUR SKIN</p>
+        <h1>Discover Your <span>Skin Type</span></h1>
+        <p>Answer these simple questions to understand your skin.</p>
+    </section>
+
+    <section class="skin-test-container">
+
+        <form id="skinTestForm">
+
+            <div class="question">
+                <h2>1. How does your skin feel after washing?</h2>
+
+                <label>
+                    <input type="radio" name="q1" value="dry" required>
+                    Tight and dry
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="oily">
+                    Oily and shiny
+                </label>
+
+                <label>
+                    <input type="radio" name="q1" value="normal">
+                    Comfortable
+                </label>
+            </div>
+
+            <div class="question">
+                <h2>2. How does your skin look during the day?</h2>
+
+                <label>
+                    <input type="radio" name="q2" value="oily" required>
+                    Shiny all over
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="dry">
+                    Dry or flaky
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="combination">
+                    Oily T-zone, dry cheeks
+                </label>
+
+                <label>
+                    <input type="radio" name="q2" value="normal">
+                    Balanced
+                </label>
+            </div>
+
+            <div class="question">
+                <h2>3. How often do you notice dry areas?</h2>
+
+                <label>
+                    <input type="radio" name="q3" value="dry" required>
+                    Often
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="normal">
+                    Sometimes
+                </label>
+
+                <label>
+                    <input type="radio" name="q3" value="oily">
+                    Rarely
+                </label>
+            </div>
+
+            <button type="submit" class="test-btn">
+                Discover My Skin Type
+            </button>
+
+        </form>
+
+        <div id="skinResult"></div>
+
+    </section>
+    <script src="js/main.js"></script>
+
+</body>
+</html>

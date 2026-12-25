@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowCare - Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main class="payment-page">
+
+    <h1>Checkout</h1>
+
+    <form id="checkoutForm">
+
+        <section>
+            <h2>Customer Information</h2>
+
+            <label>Full Name</label>
+            <input type="text" id="customerName" required>
+
+            <br>
+
+            <label>Email Address</label>
+            <input type="email" id="customerEmail" required>
+
+            <br>
+
+            <label>Phone Number</label>
+            <input type="tel" id="customerPhone" required>
+
+            <br>
+
+            <label>Governorate</label>
+            <input type="text" id="governorate" required>
+
+            <br>
+
+            <label>City</label>
+            <input type="text" id="city" required>
+
+            <br>
+
+            <label>Full Address</label>
+            <textarea id="customerAddress" required></textarea>
+
+            <br>
+
+            <label>Additional Notes</label>
+            <textarea id="notes"></textarea>
+        </section>
+
+        <section>
+            <h2>Order Summary</h2>
+
+            <div id="paymentItems"></div>
+
+            <p>
+                Total:
+                <span id="paymentTotal">$0.00</span>
+            </p>
+        </section>
+
+        <section>
+            <h2>Payment Method</h2>
+
+            <label>
+                <input type="radio" name="payment" value="Visa / Mastercard" required>
+                Visa / Mastercard
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="payment" value="Vodafone Cash">
+                Vodafone Cash
+            </label>
+
+            <br>
+
+            <label>
+                <input type="radio" name="payment" value="Cash on Delivery">
+                Cash on Delivery
+            </label>
+
+            <div id="cardFields" hidden>
+                <h3>Card Information</h3>
+                
+                <label>Cardholder Name</label>
+                <input type="text" id="cardName">
+
+                <br>
+
+                <label>Card Number</label>
+                <input type="text" id="cardNumber">
+
+                <br>
+
+                <label>Expiry Date</label>
+                <input type="text" id="cardExpiry" placeholder="MM/YY">
+
+                <br>
+
+                <label>CVV</label>
+                <input type="password" id="cardCvv">
+            </div>
+
+            <div id="vodafoneFields" hidden>
+                <h3>Vodafone Cash</h3>
+
+                <label>Wallet Phone Number</label>
+                <input type="tel" id="walletNumber">
+            </div>
+
+            <div id="cashFields" hidden>
+                <p>You will pay when your order arrives.</p>
+            </div>
+
+        </section>
+
+        <button type="submit">Confirm Order</button>
+
+    </form>
+
+</main>
+<script src="js/main.js"></script>
+</body>
+</html>
